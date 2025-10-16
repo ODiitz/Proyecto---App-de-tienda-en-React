@@ -1,0 +1,117 @@
+{
+  "users": [
+    { "id": 1, "username": "admin", "password": "admin" },
+    { "id": 2, "username": "user", "password": "user" }
+  ],
+
+  "Categorias": [
+    { "id": 1, "nombre": "Lácteos" },
+    { "id": 2, "nombre": "Refrescos" },
+    { "id": 3, "nombre": "Carnes" },
+    { "id": 4, "nombre": "Frutas" },
+    { "id": 5, "nombre": "Verduras" }
+  ],
+
+  "Productos": [
+    {
+      "id": 1,
+      "nombre": "Leche Entera",
+      "categoriaId": 1,
+      "descripcion": "Leche fresca entera de 1 litro",
+      "precio": 15.00,
+      "imagen": "https://www.ocu.org/-/media/ocu/images/home/alimentacion/alimentos/leche-y-vaso_166x900.jpg?la=es-es&rev=c93da3cb-d1e9-4481-baed-554f325a30d2&h=338&w=600&hash=2B8FCB58511FEB6B9DCB2D269B684088&mw=960"
+    },
+    {
+      "id": 2,
+      "nombre": "Yogurt Natural",
+      "categoriaId": 1,
+      "descripcion": "Yogurt natural sin azúcar 500ml",
+      "precio": 20.00,
+      "imagen": "https://media.istockphoto.com/id/865737764/es/foto/yogur-de-fresa-o-con-leche-en-vaso-de-pl%C3%A1stico-sobre-fondo-rosa.jpg?s=612x612&w=0&k=20&c=0oIO7Gq5La_qe4NVCUV1Licsje1BUbOWpa0IOKRfnqo="
+    },
+    {
+      "id": 3,
+      "nombre": "Crema de Leche",
+      "categoriaId": 1,
+      "descripcion": "Crema de leche fresca 250g",
+      "precio": 50.00,
+      "imagen": "https://wallpapers.com/images/hd/coffee-drink-with-milk-creamer-r4gjicj67ihyson4.jpg"
+    },
+    {
+      "id": 4,
+      "nombre": "Coca - Cola Zero",
+      "categoriaId": 2,
+      "descripcion": "Bebida refrescante sin azúcar 600ml",
+      "precio": 17.00,
+      "imagen": "https://wallpapers.com/images/hd/coca-cola-background-1u5xr8ese9su83c6.jpg"
+    },
+    {
+      "id": 5,
+      "nombre": "Sangría Peñafiel",
+      "categoriaId": 2,
+      "descripcion": "Bebida refrescante sabor a frutas 1LT",
+      "precio": 25.00,
+      "imagen": "https://t3.ftcdn.net/jpg/08/25/14/92/360_F_825149252_LPHUVACveElhscqrCebZIryg3n8o63Lp.jpg"
+    },
+    {
+      "id": 6,
+      "nombre": "Bistec de res fresco",
+      "categoriaId": 3,
+      "descripcion": "Bistec fresco de res 1kg",
+      "precio": 230.00,
+      "imagen": "https://wallpapers.com/images/hd/meat-5616-x-3744-picture-45fuu6krlvxhbtqe.jpg"
+    },
+    {
+      "id": 7,
+      "nombre": "Pechuga de Pollo",
+      "categoriaId": 3,
+      "descripcion": "Pechuga de pollo fresca 1kg",
+      "precio": 150.00,
+      "imagen": "https://media.istockphoto.com/id/492787098/es/foto/las-pechugas-de-pollo-en-tabla-de-cortar.jpg?s=612x612&w=0&k=20&c=aNkpVGn7iEUjNYemfEJwfGP5u2PRm8W_cJmksemx29M="
+    },
+    {
+      "id": 8,
+      "nombre": "Plátano",
+      "categoriaId": 4,
+      "descripcion": "Plátano fresco 1kg",
+      "precio": 20.00,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKYrJhXmnsIZOIRRGV9V5AVhm-Npy5fhleEQ&s"
+    },
+    {
+      "id": 9,
+      "nombre": "Manzana Roja",
+      "categoriaId": 4,
+      "descripcion": "Manzana roja fresca 1kg",
+      "precio": 30.00,
+      "imagen": "https://img.freepik.com/fotos-premium/ilustracion-generada-ia-fruta-manzana-roja-vibrante-sobre-fondo-rojo_665346-56080.jpg"
+    },
+    {
+      "id": 10,
+      "nombre": "Lechuga",
+      "categoriaId": 5,
+      "descripcion": "Lechuga fresca 1 pieza",
+      "precio": 15.00,
+      "imagen": "https://i.pinimg.com/736x/a8/71/a9/a871a9c935f3d0629782807d17eb8ca3.jpg"
+    },
+    {
+      "id": 11,
+      "nombre": "Zanahoria",
+      "categoriaId": 5,
+      "descripcion": "Zanahoria fresca 1kg",
+      "precio": 25.00,
+      "imagen": "https://wallpapers.com/images/hd/carrot-2880-x-1800-picture-peo0y5uxl5l43nsr.jpg"
+    }
+  ],
+
+  "Clientes": [
+    { "id": 1, "nombre": "Juan Perez", "edad": 28, "email": "juanperez@email.com" },
+    { "id": 2, "nombre": "Maria Gomez", "edad": 25, "email": "mariagomez@email.com" },
+    { "id": 3, "nombre": "Luis Rodriguez", "edad": 30, "email": "luisrodriguez@email.com" }
+  ],
+
+  "Pedidos": [
+    { "id": 1, "clienteId": 1, "productoId": 4, "fecha": "2025-10-13" },
+    { "id": 2, "clienteId": 2, "productoId": 1, "fecha": "2025-10-12" },
+    { "id": 3, "clienteId": 3, "productoId": 5, "fecha": "2025-10-11" }
+  ]
+}
